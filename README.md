@@ -3,7 +3,15 @@
 **Mini development branch** · Run `python -m apps` for the sonar rover. [Wiring and firmware](docs/mini.md)
 A mobile robotics project that explores how much navigation a small robot can do with three ultrasonic sensors, and what becomes possible with a 360° LiDAR scan.
 
-![Mini simulator showing three sonar beams, the camera feed and live range readings](docs/mini.png)
+## Simulation demos
+
+| Mini · Sonar avoidance | Major · LiDAR navigation |
+| --- | --- |
+| [![Mini turns away from a crate](docs/demos/mini.gif)](https://raw.githubusercontent.com/jigar541patel/nexora-robotics/main/docs/demos/mini.mp4) | [![Major follows a planned route around obstacles](docs/demos/major.gif)](https://raw.githubusercontent.com/jigar541patel/nexora-robotics/main/docs/demos/major.mp4) |
+| [**Watch Mini · 15 s**](https://raw.githubusercontent.com/jigar541patel/nexora-robotics/main/docs/demos/mini.mp4) | [**Watch Major · 16 s**](https://raw.githubusercontent.com/jigar541patel/nexora-robotics/main/docs/demos/major.mp4) |
+| Three virtual ultrasonic sensors guide the turn. Watch the front range drop as the rover approaches the crate. | The rover builds a local map and follows an A* route to a goal eight metres from its starting point. |
+
+The previews loop short excerpts. Open either MP4 for the full 720p MuJoCo run with live telemetry and the onboard camera view.
 
 ## Choose a rover
 
