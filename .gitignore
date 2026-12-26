@@ -1,0 +1,12 @@
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+.pio/
+.pio-core/
+.env
+.env.*
+*.pem
+*.key
+secrets.h
+.pioenvs/

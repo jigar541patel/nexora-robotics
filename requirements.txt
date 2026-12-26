@@ -1,0 +1,4 @@
+pygame==2.6.1
+mujoco==4.2.0
+opencv-python-headless==5.1.0.95
+PyOpenGL==4.0.0
