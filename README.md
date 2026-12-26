@@ -1,5 +1,6 @@
-# Nexora One
+# Nexora One Mini
 
+**Mini development branch** · Run `python -m apps` for the sonar rover. [Wiring and firmware](docs/mini.md)
 A mobile robotics project that explores how much navigation a small robot can do with three ultrasonic sensors, and what becomes possible with a 360° LiDAR scan.
 
 ![Mini simulator showing three sonar beams, the camera feed and live range readings](docs/mini.png)
