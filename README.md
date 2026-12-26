@@ -1,5 +1,6 @@
-# Nexora One
+# Nexora One · LiDAR platform
 
+**Major development branch** · Run `python -m apps` for mapping and goal navigation. Press R then G.
 A mobile robotics project that explores how much navigation a small robot can do with three ultrasonic sensors, and what becomes possible with a 360° LiDAR scan.
 
 ![Mini simulator showing three sonar beams, the camera feed and live range readings](docs/mini.png)
